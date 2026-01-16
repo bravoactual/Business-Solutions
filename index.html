@@ -17,6 +17,23 @@
             text-align: center;
             padding: 1em;
             font-size: 2em;
+            position: relative;
+        }
+        .login-link {
+            position: absolute;
+            top: 50%;
+            right: 20px;
+            transform: translateY(-50%);
+            color: white;
+            text-decoration: none;
+            font-size: 0.5em;
+            border: 1px solid white;
+            padding: 5px 10px;
+            border-radius: 4px;
+        }
+        .login-link:hover {
+            background-color: white;
+            color: #50b3a2;
         }
         section {
             margin: 20px;
@@ -56,6 +73,7 @@
 
     <header>
         Business Solutions - Unlock Business Growth
+        <a href="login.html" class="login-link">Login</a>
     </header>
 
     <div class="video-container">
